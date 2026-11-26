@@ -4,10 +4,20 @@ Seek is a desktop app for finding Botswana tech companies that offer attachments
 
 ## Install and run
 
+### One-liner (Linux/macOS)
+```bash
+curl -fsSL https://raw.githubusercontent.com/0xClumzzy/seek/main/install.sh | bash
+```
+
+### Local install
+```bash
+./install.sh
+```
+
+### Manual
 1. Install Rust: https://rustup.rs
 2. Open a terminal in this folder.
 3. Run:
-
 ```bash
 cargo run
 ```
