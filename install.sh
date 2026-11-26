@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Seek — one-liner install: curl -fsSL https://raw.githubusercontent.com/.../install.sh | bash
+# Seek — one-liner install: curl -fsSL https://raw.githubusercontent.com/clumzzy/seek/main/install.sh | bash
 # Or run locally: ./install.sh [--system]
 
 set -euo pipefail
@@ -13,6 +13,9 @@ NC='\033[0m'
 info() { echo -e "${GREEN}[seek]${NC} $*"; }
 warn() { echo -e "${YELLOW}[seek]${NC} $*"; }
 err() { echo -e "${RED}[seek]${NC} $*" >&2; }
+
+REPO_URL="https://github.com/0xClumzzy/seek"
+REPO_DIR="$HOME/.local/share/seek"
 
 # Parse args
 INSTALL_SYSTEM=false
@@ -28,6 +31,19 @@ for arg in "$@"; do
         *) err "Unknown arg: $arg"; exit 1 ;;
     esac
 done
+
+# If not in a seek repo, try to clone it
+if [[ ! -f "Cargo.toml" ]] || ! grep -q 'name = "seek"' Cargo.toml 2>/dev/null; then
+    info "Not in seek repo. Trying to clone..."
+    rm -rf "$REPO_DIR"
+    if git clone --depth 1 "$REPO_URL" "$REPO_DIR" 2>/dev/null; then
+        cd "$REPO_DIR"
+    else
+        err "Could not clone $REPO_URL. Run this script from the seek project directory,"
+        err "or push the repo to GitHub first for the one-liner to work."
+        exit 1
+    fi
+fi
 
 # Check for Rust
 if ! command -v cargo &>/dev/null; then
