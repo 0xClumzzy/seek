@@ -1,0 +1,5310 @@
+{
+  "schema": {
+    "fields": [
+      "slug",
+      "name",
+      "category",
+      "sector",
+      "location",
+      "ownership",
+      "website",
+      "careersUrl",
+      "applyEmail",
+      "offersAttachment",
+      "offersInternship",
+      "attachmentNotes",
+      "citizensOnly",
+      "docsRequired",
+      "notes",
+      "verified",
+      "lastVerified",
+      "sources"
+    ],
+    "categories": [
+      "gov-parastatal",
+      "bank",
+      "insurance",
+      "fintech",
+      "it-services",
+      "startup",
+      "bd ih-member"
+    ]
+  },
+  "lastVerified": "2026-11-26",
+  "companies": [
+    {
+      "slug": "btc",
+      "name": "Botswana Telecommunications Corporation (BTC)",
+      "category": "gov-parastatal",
+      "sector": [
+        "telecom",
+        "ICT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "government parastatal",
+      "website": "https://www.btc.bw",
+      "careersUrl": "https://www.btc.bw",
+      "applyEmail": null,
+      "offersAttachment": true,
+      "offersInternship": true,
+      "attachmentNotes": "Student attachments documented; interns called 'Attaché/Attache'.",
+      "citizensOnly": true,
+      "docsRequired": null,
+      "notes": "Tech arm Botswana Fibre Networks (BOFINET); ~600-700 staff.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "btc.bw"
+      ]
+    },
+    {
+      "slug": "bofonet",
+      "name": "Botswana Fibre Networks (BOFINET)",
+      "category": "gov-parastatal",
+      "sector": [
+        "telecom",
+        "networking"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "BTC subsidiary",
+      "website": "https://www.bofinet.co.bw",
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": true,
+      "docsRequired": null,
+      "notes": "National fibre backbone; intern intake not individually verified.",
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "bofinet.co.bw"
+      ]
+    },
+    {
+      "slug": "orange-botswana",
+      "name": "Orange Botswana",
+      "category": "gov-parastatal",
+      "sector": [
+        "telecom",
+        "mobile money",
+        "ICT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "Orange Group",
+      "website": "https://www.orange.co.bw",
+      "careersUrl": "https://orange.jobs",
+      "applyEmail": null,
+      "offersAttachment": true,
+      "offersInternship": true,
+      "attachmentNotes": "Orange Graduate Trainee Programme 2026; OMEA Graduate Program; roles incl IT & Networks, cybersecurity, developers, data, Orange Money, security/IT governance.",
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Also has had digital-solutions interns.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "orange.co.bw/job-offers.html",
+        "orange.jobs"
+      ]
+    },
+    {
+      "slug": "mascom",
+      "name": "Mascom Wireless Botswana",
+      "category": "gov-parastatal",
+      "sector": [
+        "telecom",
+        "fintech"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private (BW majority)",
+      "website": "https://www.mascom.bw",
+      "careersUrl": "https://www.mascom.bw/careers",
+      "applyEmail": "recruitment@mascom.bw",
+      "offersAttachment": true,
+      "offersInternship": true,
+      "attachmentNotes": "Verified intern roles: Digital Platforms Intern, Data Networks Engineer Intern, Network Reporting Intern (Python/Power BI/MLOps), Fintech Intern, Business Support Intern, Product Management Intern, Network Infrastructure Interns.",
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "No hand delivery; email only.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "mascom.bw/careers"
+      ]
+    },
+    {
+      "slug": "bank-of-botswana",
+      "name": "Bank of Botswana",
+      "category": "bank",
+      "sector": [
+        "central bank",
+        "ICT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "central bank",
+      "website": "https://www.bb.org.bw",
+      "careersUrl": "https://www.bb.org.bw",
+      "applyEmail": null,
+      "offersAttachment": true,
+      "offersInternship": true,
+      "attachmentNotes": "Computer Information Systems interns documented; govt careers portal.",
+      "citizensOnly": true,
+      "docsRequired": [
+        "certified Omang",
+        "certified qualifications",
+        "CV",
+        "references"
+      ],
+      "notes": "Priority to citizens; probation required.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "bb.org.bw"
+      ]
+    },
+    {
+      "slug": "botswana-post",
+      "name": "Botswana Post",
+      "category": "gov-parastatal",
+      "sector": [
+        "postal",
+        "ICT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "government parastatal",
+      "website": "https://www.botswanapost.co.bw",
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": "Historically ICT attachments; not individually verified.",
+      "citizensOnly": true,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "bposaccos",
+      "name": "Botswana Post Office Savings & Credit Cooperative (BPOSACCOS)",
+      "category": "fintech",
+      "sector": [
+        "cooperative banking",
+        "ICT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "cooperative",
+      "website": "https://www.bposaccos.co.bw",
+      "careersUrl": null,
+      "applyEmail": "recruitment@bposaccos.co.bw",
+      "offersAttachment": true,
+      "offersInternship": true,
+      "attachmentNotes": "IT Officer internship documented.",
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "ibranchrecruiters.com"
+      ]
+    },
+    {
+      "slug": "bpc",
+      "name": "Botswana Power Corporation (BPC)",
+      "category": "gov-parastatal",
+      "sector": [
+        "energy",
+        "ICT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "government parastatal",
+      "website": "https://www.bpc.bw",
+      "careersUrl": "https://www.bpc.bw",
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": "ICT attachments historically; not individually verified.",
+      "citizensOnly": true,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "bpc.bw"
+      ]
+    },
+    {
+      "slug": "botswana-railways",
+      "name": "Botswana Railways",
+      "category": "gov-parastatal",
+      "sector": [
+        "rail",
+        "ICT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "government parastatal",
+      "website": "https://www.br.bw",
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": "ICT attachments historically; not individually verified.",
+      "citizensOnly": true,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "botswana-meat-commission",
+      "name": "Botswana Meat Commission",
+      "category": "gov-parastatal",
+      "sector": [
+        "agri",
+        "ICT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "government parastatal",
+      "website": "https://www.bmc.bw",
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": "ICT attachments historically; not individually verified.",
+      "citizensOnly": true,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "bocra",
+      "name": "Botswana Communications Regulatory Authority (BOCRA)",
+      "category": "gov-parastatal",
+      "sector": [
+        "ICT regulator"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "government regulator",
+      "website": "https://www.bocra.org.bw",
+      "careersUrl": "https://www.bocra.org.bw",
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": "Interns not individually verified.",
+      "citizensOnly": true,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "bocra.org.bw"
+      ]
+    },
+    {
+      "slug": "ministry-ict",
+      "name": "Ministry of Communications, Science and Technology / Ministry of ICT",
+      "category": "gov-parastatal",
+      "sector": [
+        "government ICT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "government",
+      "website": "https://www.gov.bw",
+      "careersUrl": "https://www.gov.bw",
+      "applyEmail": null,
+      "offersAttachment": true,
+      "offersInternship": true,
+      "attachmentNotes": "Govt ICT roles; NIP placements via DNSI/MYSC.",
+      "citizensOnly": true,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "gov.bw"
+      ]
+    },
+    {
+      "slug": "debswana",
+      "name": "Debswana Diamond Company",
+      "category": "gov-parastatal",
+      "sector": [
+        "mining",
+        "ICT"
+      ],
+      "location": [
+        "Gaborone",
+        "Jwaneng",
+        "Orapa",
+        "Letlhakane"
+      ],
+      "ownership": "joint venture (govt + De Beers)",
+      "website": "https://www.debswana.com",
+      "careersUrl": "https://www.debswana.com",
+      "applyEmail": null,
+      "offersAttachment": true,
+      "offersInternship": true,
+      "attachmentNotes": "6-month industrial attachment in I&TI (Information & Technology Integration); rotations through Applications, Cybersecurity, Service Desk, ERP SAP, Data Analytics, Networks, Back Office Infrastructure; also graduate trainee programme incl IT; advertised irregularly.",
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "University career offices advertise pipeline.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "debswana.com",
+        "linkedin.com"
+      ]
+    },
+    {
+      "slug": "eicb",
+      "name": "Exploration Investment Company Botswana (EICB)",
+      "category": "gov-parastatal",
+      "sector": [
+        "mining investment",
+        "ICT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "government",
+      "website": "https://www.eicb.co.bw",
+      "careersUrl": "https://www.eicb.co.bw",
+      "applyEmail": "brownc@eicb.co.bw",
+      "offersAttachment": true,
+      "offersInternship": true,
+      "attachmentNotes": "Internship X2, ICT discipline, 2-year fixed contract; citizen; CV + certified certs + transcripts + ID; PO Box 30 AAH Masa. (Listing closed 31 Oct 2026; watch re-adverts.)",
+      "citizensOnly": true,
+      "docsRequired": [
+        "CV",
+        "cover letter",
+        "certified certificates",
+        "transcripts",
+        "ID"
+      ],
+      "notes": null,
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "skyjobs.co.bw",
+        "eicb.co.bw"
+      ]
+    },
+    {
+      "slug": "bitri",
+      "name": "Botswana Institute of Technology Research and Innovation (BITRI)",
+      "category": "gov-parastatal",
+      "sector": [
+        "research",
+        "ICT",
+        "innovation"
+      ],
+      "location": [
+        "Gaborone",
+        "Kanye",
+        "Palapye"
+      ],
+      "ownership": "government parastatal",
+      "website": "https://bitri.co.bw",
+      "careersUrl": "https://bitri.co.bw",
+      "applyEmail": null,
+      "offersAttachment": true,
+      "offersInternship": true,
+      "attachmentNotes": "ICTAssociate@BITRI Youth Associate ICT Programme: 2-year hands-on research internships (Kanye/Palapye; verify current); Signcoach app.",
+      "citizensOnly": true,
+      "docsRequired": null,
+      "notes": "Replaces dissolved BOTEC + RIIC.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "bb.org.bw",
+        "bitri.co.bw",
+        "dailynews.gov.bw",
+        "https://bitri.co.bw"
+      ]
+    },
+    {
+      "slug": "botec",
+      "name": "Botswana Technology Centre (BOTEC)",
+      "category": "gov-parastatal",
+      "sector": [
+        "research",
+        "ICT",
+        "energy",
+        "electronics"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "government (being dissolved)",
+      "website": "https://www.botec.bw",
+      "careersUrl": null,
+      "applyEmail": "scitech@botec.bw",
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": true,
+      "docsRequired": null,
+      "notes": "Govt R&D since 1979; reported dissolved; assets moved to BITRI. Contact historically P/Bag 0082, Plot 50654 Machel Drive. Verify current status.",
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "mabumbe.com",
+        "wipo.int",
+        "bb.org.bw"
+      ]
+    },
+    {
+      "slug": "bd ih",
+      "name": "Botswana Digital & Innovation Hub (BDIH; formerly Botswana Innovation Hub)",
+      "category": "gov-parastatal",
+      "sector": [
+        "science park",
+        "innovation",
+        "incubation"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "government",
+      "website": "https://www.bih.co.bw",
+      "careersUrl": "https://www.bih.co.bw/our-members",
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Incubation via First Steps Venture Centre (FSVC); Innovation Fund; member list at bih.co.bw/our-members; member startups are strong targets. Plot 69184 Block 8.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "bih.co.bw"
+      ]
+    },
+    {
+      "slug": "botswana-tech-fund",
+      "name": "Botswana Tech Fund",
+      "category": "fintech",
+      "sector": [
+        "investment fund",
+        "tech"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "government fund",
+      "website": "https://www.botswanatech.com",
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Portfolio: Areye Technologies, Botsogo Jwame, Ipachi Capital, Slash, Koloso, Moovha, PatientCare. Apply to portfolio companies.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "botswanatech.com"
+      ]
+    },
+    {
+      "slug": "fnb-botswana",
+      "name": "FNB Botswana (FirstRand)",
+      "category": "bank",
+      "sector": [
+        "banking",
+        "IT",
+        "data",
+        "engineering"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "FirstRand group",
+      "website": "https://www.fnbbotswana.co.bw",
+      "careersUrl": "https://www.fnbbotswana.co.bw/careers",
+      "applyEmail": null,
+      "offersAttachment": true,
+      "offersInternship": true,
+      "attachmentNotes": "Young Talent Development Programme x5 (2027; citizen; Digital/Data/Engineering/Technology; closed 21 Oct 2026 per listing); Future League (final/penultimate year, Sci-IT/Stats/Actuarial/Eng, Mar-Jun, June/Dec intakes); FNB International Graduate Programme incl Botswana; IT/Technology Service Division (Java, Spring Boot, Angular, frontend/backend, data/AI); documented industrial attachments. Apply firstrand.wd3.myworkdayjobs.com.",
+      "citizensOnly": null,
+      "docsRequired": [
+        "updated CV",
+        "certified Omang",
+        "certified certificates",
+        "full transcript with GPA"
+      ],
+      "notes": null,
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "fnbbotswana.co.bw/careers",
+        "firstrand.wd3.myworkdayjobs.com"
+      ]
+    },
+    {
+      "slug": "stanbic-botswana",
+      "name": "Stanbic Bank Botswana",
+      "category": "bank",
+      "sector": [
+        "banking",
+        "IT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "Standard Bank group",
+      "website": "https://www.stanbicbank.co.bw",
+      "careersUrl": "https://www.stanbicbank.co.bw",
+      "applyEmail": null,
+      "offersAttachment": true,
+      "offersInternship": true,
+      "attachmentNotes": "Graduate Development Programme + internships; DNSI allowance paymaster.",
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "stanbicbank.co.bw"
+      ]
+    },
+    {
+      "slug": "bancabc",
+      "name": "BancABC Botswana",
+      "category": "bank",
+      "sector": [
+        "banking",
+        "IT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "ABC Holdings",
+      "website": "https://www.bancabc.bw",
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": "Banking IT; intern intake not individually verified.",
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": " NOTE 2026-11-26 link check: bancabc.bw not resolving from this environment; verify manually.",
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "bank-gaborone",
+      "name": "Bank Gaborone",
+      "category": "bank",
+      "sector": [
+        "banking",
+        "IT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": "https://www.bankgaborone.co.bw",
+      "careersUrl": "https://www.bankgaborone.co.bw",
+      "applyEmail": null,
+      "offersAttachment": true,
+      "offersInternship": true,
+      "attachmentNotes": "Graduate Trainee Programme, 18-month rotation since 2019.",
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "jobsiz.com"
+      ]
+    },
+    {
+      "slug": "access-bank-bw",
+      "name": "Access Bank Botswana",
+      "category": "bank",
+      "sector": [
+        "banking",
+        "IT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "Access Bank group",
+      "website": "https://www.accessbankplc.com",
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": true,
+      "offersInternship": true,
+      "attachmentNotes": "Graduate Trainee Programme (2nd cohort Jul 2026; training at Business School of Excellence, Lagos; retail/corporate/risk/operations/strategy).",
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "jobsiz.com"
+      ]
+    },
+    {
+      "slug": "first-capital-bank",
+      "name": "First Capital Bank Botswana (FMBcapital)",
+      "category": "bank",
+      "sector": [
+        "banking",
+        "IT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "FMBcapital",
+      "website": "https://www.fmbcapital.com",
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": true,
+      "offersInternship": true,
+      "attachmentNotes": "Graduate Trainees Programme.",
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "jobsiz.com"
+      ]
+    },
+    {
+      "slug": "standard-chartered-bw",
+      "name": "Standard Chartered Botswana",
+      "category": "bank",
+      "sector": [
+        "banking",
+        "IT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "Standard Chartered group",
+      "website": "https://www.sc.com/bw",
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": "IT functions; intern intake not individually verified.",
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "absa-bw",
+      "name": "Absa Botswana",
+      "category": "bank",
+      "sector": [
+        "banking",
+        "IT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "Absa group",
+      "website": "https://www.absa.co.bw",
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": "IT functions; intern intake not individually verified.",
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "nedbank-bw",
+      "name": "Nedbank Botswana",
+      "category": "bank",
+      "sector": [
+        "banking",
+        "IT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "Nedbank group",
+      "website": "https://www.nedbank.co.bw",
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": "IT functions; intern intake not individually verified.",
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "bse",
+      "name": "Botswana Stock Exchange (BSE)",
+      "category": "fintech",
+      "sector": [
+        "capital markets",
+        "ICT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "government parastatal",
+      "website": "https://www.bse.co.bw",
+      "careersUrl": "https://www.bse.co.bw",
+      "applyEmail": null,
+      "offersAttachment": true,
+      "offersInternship": true,
+      "attachmentNotes": "Graduate Trainee Programme/Internship page; no vacancies when checked; watch it.",
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "bse.co.bw",
+        "jobsiz.com"
+      ]
+    },
+    {
+      "slug": "alpha-direct",
+      "name": "Alpha Direct",
+      "category": "insurance",
+      "sector": [
+        "insurance",
+        "insurtech",
+        "data"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": "https://www.alphadirect.co.bw",
+      "careersUrl": "https://odoo.alphadirect.co.bw/jobs",
+      "applyEmail": null,
+      "offersAttachment": true,
+      "offersInternship": true,
+      "attachmentNotes": "Odoo careers 'Industrial Attachment'; final-year diploma/degree; areas incl Data Analytics, Software Development, Network/Computer Systems Engineering; 6 months; CV + transcripts + placement letter.",
+      "citizensOnly": null,
+      "docsRequired": [
+        "CV",
+        "academic transcripts",
+        "placement letter"
+      ],
+      "notes": null,
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "odoo.alphadirect.co.bw/jobs"
+      ]
+    },
+    {
+      "slug": "ey-botswana",
+      "name": "EY Botswana",
+      "category": "it-services",
+      "sector": [
+        "IT audit",
+        "consulting",
+        "technology risk"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "EY group",
+      "website": "https://www.ey.com",
+      "careersUrl": "https://jobs.accaglobal.com",
+      "applyEmail": null,
+      "offersAttachment": true,
+      "offersInternship": true,
+      "attachmentNotes": "IT Audit Intern (Botswana); posted Nov 2026; closes 11 Dec 2026; Accounting/IS/CS/Finance/Management; IT risk/controls.",
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "jobs.accaglobal.com"
+      ]
+    },
+    {
+      "slug": "deloitte-bw",
+      "name": "Deloitte Botswana",
+      "category": "it-services",
+      "sector": [
+        "IT audit",
+        "consulting"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "Deloitte group",
+      "website": "https://www.deloitte.com/bw",
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": "IT audit/tech tracks; not individually verified.",
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "pwc-bw",
+      "name": "PwC Botswana",
+      "category": "it-services",
+      "sector": [
+        "IT audit",
+        "consulting"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "PwC group",
+      "website": "https://www.pwc.com/bw",
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": "IT audit/tech tracks; not individually verified.",
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "kpmg-bw",
+      "name": "KPMG Botswana",
+      "category": "it-services",
+      "sector": [
+        "IT audit",
+        "consulting"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "KPMG group",
+      "website": "https://home.kpmg/bw",
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": "IT audit/tech tracks; not individually verified.",
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "findev",
+      "name": "FinDev Services (Pty) Ltd",
+      "category": "it-services",
+      "sector": [
+        "financial software",
+        "banking",
+        "insurance",
+        "capital markets"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": "https://www.findevsoft.com",
+      "careersUrl": null,
+      "applyEmail": "info@findevsoft.com",
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Since 2005; 9 products; BITC-accredited; Unit 8 Nkwe Square.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "findevsoft.com"
+      ]
+    },
+    {
+      "slug": "consult-it",
+      "name": "Consult IT (CIT)",
+      "category": "it-services",
+      "sector": [
+        "systems integration",
+        "ICT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": "https://www.cit.co.bw",
+      "careersUrl": null,
+      "applyEmail": "cit@cit.co.bw",
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Since 2004; animal ID/traceability BAITS; Plot 183 Unit 4 GICP.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "cit.co.bw"
+      ]
+    },
+    {
+      "slug": "core-technology",
+      "name": "Core Technology (Pty) Ltd (CoreTechBW)",
+      "category": "it-services",
+      "sector": [
+        "enterprise systems",
+        "cybersecurity",
+        "national platforms"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "100% citizen-owned",
+      "website": "https://www.coretechbw.com",
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Since 2008; PPRA-registered; Grit-Tech House Plot 20634.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "coretechbw.com"
+      ]
+    },
+    {
+      "slug": "ubber-software",
+      "name": "Übber Software (Pty) Ltd",
+      "category": "it-services",
+      "sector": [
+        "software",
+        "web",
+        "cybersecurity"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": "https://www.ubbersoftware.com",
+      "careersUrl": null,
+      "applyEmail": "info@ubbersoftware.com",
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Since 2008; products BantuHR, Karata, Dikarabo, Spin&Win; Plot 17322 Gaborone West.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "ubbersoftware.com"
+      ]
+    },
+    {
+      "slug": "zimele",
+      "name": "Zimele Technologies Botswana",
+      "category": "it-services",
+      "sector": [
+        "SAP/ERP",
+        "ICT consultancy",
+        "managed IT",
+        "training"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "100% citizen-owned",
+      "website": "https://zimele.co.bw",
+      "careersUrl": null,
+      "applyEmail": "info@zimele.co.bw",
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Since 2020; Sunshine Office Park.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "zimele.co.bw"
+      ]
+    },
+    {
+      "slug": "cbs-botswana",
+      "name": "Corporate Business Solutions (CBS) Botswana",
+      "category": "it-services",
+      "sector": [
+        "ERP",
+        "Microsoft",
+        "SAP"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": "https://www.cbs-botswana.com",
+      "careersUrl": null,
+      "applyEmail": "info@cbs-botswana.com",
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Since 1997; Microsoft Gold + SAP partner. NOTE 2026-11-26 link check: https root returns 404; http redirects; verify contact manually.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "cbs-botswana.com"
+      ]
+    },
+    {
+      "slug": "iktara",
+      "name": "Iktara Infotech (Pty) Ltd",
+      "category": "it-services",
+      "sector": [
+        "ERP",
+        "enterprise",
+        "aviation systems"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": "sales@iktarainfotech.com",
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Since 2017; owns Vortech Associates (aviation/ATC/navigation; acquired 2023); Plot 28562.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "cet",
+      "name": "Cutting Edge Technologies (CET)",
+      "category": "it-services",
+      "sector": [
+        "ICT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "100% citizen-owned",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": "info@cet.co.bw",
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Commerce Park Unit 5.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "sahani",
+      "name": "Sahani Technologies Pty Ltd",
+      "category": "it-services",
+      "sector": [
+        "ICT infra",
+        "cybersecurity",
+        "software",
+        "AI",
+        "IoT",
+        "energy",
+        "hardware"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": "info@sahanitech.com",
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Commerce Park Unit 12 Plot 170; reg BW00009777609.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "it-iq",
+      "name": "IT-IQ Botswana (ITIQ)",
+      "category": "it-services",
+      "sector": [
+        "managed IT",
+        "digitalisation",
+        "training",
+        "testing",
+        "hardware/software"
+      ],
+      "location": [
+        "Gaborone",
+        "Francistown",
+        "Kasane",
+        "Maun"
+      ],
+      "ownership": "private",
+      "website": "https://www.itiq.co.bw",
+      "careersUrl": null,
+      "applyEmail": "info@itiq.co.bw",
+      "offersAttachment": true,
+      "offersInternship": true,
+      "attachmentNotes": "Since 1999; 30-40 staff; runs student attachments; FCTVE partnership; slots often filled.",
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "GICP Plot 68 Unit 8 Gaborone.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "itiq.co.bw",
+        "linkedin.com"
+      ]
+    },
+    {
+      "slug": "carerra",
+      "name": "Carerra (Carerra Holdings)",
+      "category": "it-services",
+      "sector": [
+        "managed IT",
+        "security",
+        "cloud",
+        "CRM",
+        "MDM",
+        "hosted email",
+        "pentesting"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "100-200 staff.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "signalhire.com"
+      ]
+    },
+    {
+      "slug": "stencil",
+      "name": "Stencil Technologies",
+      "category": "it-services",
+      "sector": [
+        "digital transformation",
+        "software",
+        "cybersecurity",
+        "SaaS",
+        "mobile"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": "info@stenciltechnologies.com",
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Bulk SMS, self-service airtime/electricity, KYC facial recognition.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "startuplist.africa"
+      ]
+    },
+    {
+      "slug": "excipient",
+      "name": "EXCIPIENT",
+      "category": "it-services",
+      "sector": [
+        "web",
+        "mobile",
+        "IT consultancy"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Since 2020; Phakalane.",
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "mind-q",
+      "name": "Mind Q",
+      "category": "it-services",
+      "sector": [
+        "web",
+        "mobile",
+        "e-commerce"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Since 2004.",
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "rpc-data",
+      "name": "RPC Data Limited",
+      "category": "it-services",
+      "sector": [
+        "systems integration",
+        "software",
+        "Oracle",
+        "Microsoft"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": "https://www.rpcdata.co.bw",
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Since 1989. NOTE 2026-11-26 link check: rpcdata.co.bw domain not resolving; verify site manually.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "rpcdata.co.bw"
+      ]
+    },
+    {
+      "slug": "weblogic",
+      "name": "Weblogic Botswana",
+      "category": "it-services",
+      "sector": [
+        "web",
+        "software"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Since 2006; Commerce Park.",
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "icl-botswana",
+      "name": "ICL Botswana (International Computers Ltd)",
+      "category": "it-services",
+      "sector": [
+        "ICT support",
+        "consulting"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": "https://www.icl.bw",
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": true,
+      "offersInternship": true,
+      "attachmentNotes": "Documented 75-day industrial attachment.",
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Since 1977.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "icl.bw",
+        "linkedin.com"
+      ]
+    },
+    {
+      "slug": "reliance-infosystems",
+      "name": "Reliance Infosystems",
+      "category": "it-services",
+      "sector": [
+        "Microsoft cloud",
+        "Azure"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": true,
+      "offersInternship": true,
+      "attachmentNotes": "Microsoft cloud intern; may convert to Cloud Solutions Architect.",
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "linkedin.com"
+      ]
+    },
+    {
+      "slug": "bcx",
+      "name": "BCX / BCX Ultimate Software (Business Connexion group)",
+      "category": "it-services",
+      "sector": [
+        "cloud",
+        "security",
+        "IoT",
+        "HR/payroll digital",
+        "PoS",
+        "Microsoft"
+      ],
+      "location": [
+        "Gaborone",
+        "Francistown",
+        "Maun"
+      ],
+      "ownership": "Business Connexion",
+      "website": "https://www.bcx.co.za",
+      "careersUrl": null,
+      "applyEmail": "Stanley.macheka@bcx.bw",
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Microsoft Certified Partner; Plot 178 Unit 1 GICP. Site domain bcx.bw not resolving; Business Connexion BCX group site bcx.co.za (bot-blocks 403); apply email @bcx.bw.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "bcx.bw",
+        "bcx.co.za"
+      ]
+    },
+    {
+      "slug": "sais-digital",
+      "name": "SAiS Digital / SAiS - Software Application & Information Solutions",
+      "category": "it-services",
+      "sector": [
+        "SAP",
+        "government systems"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "SAP partner; gov.",
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "ict-dynamix",
+      "name": "ICT Dynamix (Pty) Ltd",
+      "category": "it-services",
+      "sector": [
+        "ICT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "sil-botswana",
+      "name": "SIL Botswana",
+      "category": "it-services",
+      "sector": [
+        "digital platforms",
+        "system integration",
+        "cybersecurity",
+        "enterprise systems"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Since 2004; also Mauritius/E. Africa.",
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "xavier-africa",
+      "name": "Xavier Africa",
+      "category": "it-services",
+      "sector": [
+        "teledoc",
+        "healthtech"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Since 2019.",
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "kaelekae",
+      "name": "Kaelekae",
+      "category": "it-services",
+      "sector": [
+        "ICT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Since 2019.",
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "open-hive",
+      "name": "Open Hive",
+      "category": "it-services",
+      "sector": [
+        "ICT"
+      ],
+      "location": [
+        "Maun"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Since 2021.",
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "sit",
+      "name": "Systems & Information Technology Pty Ltd (SIT)",
+      "category": "it-services",
+      "sector": [
+        "ICT",
+        "systems"
+      ],
+      "location": [
+        "GICP"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Since 1992; 100-200 staff.",
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "bergstan",
+      "name": "Bergstan",
+      "category": "it-services",
+      "sector": [
+        "ICT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "nexim",
+      "name": "Nexim Solutions (PTY) LTD",
+      "category": "it-services",
+      "sector": [
+        "ICT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "verbosec",
+      "name": "Verbosec",
+      "category": "it-services",
+      "sector": [
+        "ICT",
+        "security"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "akisha",
+      "name": "Akisha Solutions",
+      "category": "it-services",
+      "sector": [
+        "global IT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Since 2011.",
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "geoflux",
+      "name": "Geoflux (Pty)Ltd",
+      "category": "it-services",
+      "sector": [
+        "GIS",
+        "ICT",
+        "tracking"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Since 1989.",
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "ctrack",
+      "name": "Ctrack Botswana",
+      "category": "it-services",
+      "sector": [
+        "fleet",
+        "tracking",
+        "IoT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "frotcom",
+      "name": "Frotcom Botswana",
+      "category": "it-services",
+      "sector": [
+        "fleet",
+        "IoT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "Frotcom group",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Cape Town + Gaborone; BW entity.",
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "cube-route",
+      "name": "CUBE ROUTE",
+      "category": "it-services",
+      "sector": [
+        "tracking",
+        "IoT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "tracker-bw",
+      "name": "Tracker Botswana",
+      "category": "it-services",
+      "sector": [
+        "tracking",
+        "IoT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "it-integrators",
+      "name": "IT Integrators (ITi) Botswana",
+      "category": "it-services",
+      "sector": [
+        "ICT",
+        "networking"
+      ],
+      "location": [
+        "Gaborone",
+        "Palapye",
+        "Francistown",
+        "Maun",
+        "Lobatse",
+        "Kasane"
+      ],
+      "ownership": "100% women-owned & citizen-employed",
+      "website": "https://www.itibots.com",
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "itibots.com"
+      ]
+    },
+    {
+      "slug": "bit-bite",
+      "name": "Bit-Bite",
+      "category": "it-services",
+      "sector": [
+        "IT support",
+        "web",
+        "mobile",
+        "hosting",
+        "security",
+        "networking"
+      ],
+      "location": [
+        "Gaborone",
+        "Francistown"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "mics",
+      "name": "MICS Maun Internet & Computer Services",
+      "category": "it-services",
+      "sector": [
+        "hosting",
+        "networking",
+        "Microsoft"
+      ],
+      "location": [
+        "Maun"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Since 2000.",
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "axcess-computers",
+      "name": "Axcess Computers",
+      "category": "it-services",
+      "sector": [
+        "hardware",
+        "maintenance"
+      ],
+      "location": [
+        "Maun"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "ekrorn",
+      "name": "Ekrorn Systems",
+      "category": "it-services",
+      "sector": [
+        "ICT"
+      ],
+      "location": [
+        "Francistown"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "maypro",
+      "name": "Maypro Solutions",
+      "category": "it-services",
+      "sector": [
+        "ICT"
+      ],
+      "location": [
+        "Francistown"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "xcipher",
+      "name": "Xcipher Technologies",
+      "category": "it-services",
+      "sector": [
+        "cybersecurity",
+        "software",
+        "IT"
+      ],
+      "location": [
+        "Francistown"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "zing-software",
+      "name": "Zing Software",
+      "category": "it-services",
+      "sector": [
+        "software"
+      ],
+      "location": [
+        "Tonota"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "service-line-engineering",
+      "name": "Service Line Engineering",
+      "category": "it-services",
+      "sector": [
+        "networking",
+        "WiFi",
+        "connectivity"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "bih.co.bw"
+      ]
+    },
+    {
+      "slug": "iob",
+      "name": "Internet Options Botswana (IOB / iCUBE)",
+      "category": "it-services",
+      "sector": [
+        "networking",
+        "ICT"
+      ],
+      "location": [
+        "Gaborone",
+        "Maun"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": true,
+      "offersInternship": true,
+      "attachmentNotes": "Networking attachments documented.",
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "linkedin.com"
+      ]
+    },
+    {
+      "slug": "internal-drift",
+      "name": "Internal Drift Holdings",
+      "category": "it-services",
+      "sector": [
+        "bulk SMS",
+        "WhatsApp",
+        "communications"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": "sales@internaldrift.com",
+      "offersAttachment": true,
+      "offersInternship": true,
+      "attachmentNotes": "Technical Support Engineer Intern documented.",
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "linkedin.com"
+      ]
+    },
+    {
+      "slug": "iot-communications",
+      "name": "IoT Communications (Pty) Ltd",
+      "category": "it-services",
+      "sector": [
+        "IoT",
+        "cloud",
+        "SaaS"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": "hr@iotcomms.co.bw",
+      "offersAttachment": true,
+      "offersInternship": true,
+      "attachmentNotes": "Software Developer Intern documented.",
+      "citizensOnly": null,
+      "docsRequired": [
+        "cover letter",
+        "CV"
+      ],
+      "notes": null,
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "linkedin.com",
+        "startuplist.africa"
+      ]
+    },
+    {
+      "slug": "northern-technology",
+      "name": "Northern Technology Botswana",
+      "category": "it-services",
+      "sector": [
+        "SMS",
+        "USSD",
+        "mobile money",
+        "SaaS"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "startuplist.africa"
+      ]
+    },
+    {
+      "slug": "brastorne",
+      "name": "Brastorne",
+      "category": "it-services",
+      "sector": [
+        "USSD",
+        "IVR",
+        "SMS",
+        "mobile technology"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": "https://www.brastorne.com",
+      "careersUrl": null,
+      "applyEmail": "martin@brastorne.com",
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "BITC exporter.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "bitc.co.bw"
+      ]
+    },
+    {
+      "slug": "ditec-mobile",
+      "name": "Ditec Mobile",
+      "category": "it-services",
+      "sector": [
+        "mobile phones",
+        "hardware",
+        "software"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "100% citizen-owned",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Since 2002; manufactures phones; BITC exporter.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "bitc.co.bw"
+      ]
+    },
+    {
+      "slug": "emdy",
+      "name": "Emdy Solutions",
+      "category": "it-services",
+      "sector": [
+        "biometrics",
+        "ID systems"
+      ],
+      "location": [
+        "Botswana"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "BOCRA NIIS ID system partner; since 2002.",
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "cloud-point",
+      "name": "Cloud Point BW",
+      "category": "it-services",
+      "sector": [
+        "cloud",
+        "software"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": "https://www.cloudpoint.co.bw",
+      "careersUrl": "https://www.cloudpoint.co.bw/careers",
+      "applyEmail": null,
+      "offersAttachment": true,
+      "offersInternship": true,
+      "attachmentNotes": "Software Developer Intern documented; listing expired Oct 2026; check site.",
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "cloudpoint.co.bw/careers",
+        "jobsbotswana.info"
+      ]
+    },
+    {
+      "slug": "cloud-raptor",
+      "name": "Cloud Raptor Botswana",
+      "category": "it-services",
+      "sector": [
+        "cloud",
+        "SaaS"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "startuplist.africa"
+      ]
+    },
+    {
+      "slug": "syntax",
+      "name": "Syntax",
+      "category": "it-services",
+      "sector": [
+        "SAP",
+        "Oracle",
+        "cloud",
+        "AI",
+        "managed infra"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "global",
+      "website": "https://www.syntax.com",
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": true,
+      "offersInternship": true,
+      "attachmentNotes": "Botswana office; Werkstudent/Industrial IoT & AI intern listing.",
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Since 1972.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "syntax.com",
+        "emploive.com"
+      ]
+    },
+    {
+      "slug": "risk-ai",
+      "name": "Risk AI",
+      "category": "startup",
+      "sector": [
+        "AI",
+        "risk"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "ai-konsult",
+      "name": "Ai Konsult",
+      "category": "startup",
+      "sector": [
+        "AI"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "seipone-ai",
+      "name": "Seipone.ai",
+      "category": "startup",
+      "sector": [
+        "AI",
+        "data"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "anton-tech",
+      "name": "Anton Tech (Project Anton)",
+      "category": "startup",
+      "sector": [
+        "ML/DL",
+        "agritech"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": "https://www.anton.co.bw",
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "kraalsense",
+      "name": "KraalSense",
+      "category": "startup",
+      "sector": [
+        "agritech",
+        "IoT",
+        "SaaS"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "startuplist.africa"
+      ]
+    },
+    {
+      "slug": "tend-ai",
+      "name": "Tend.ai",
+      "category": "startup",
+      "sector": [
+        "AI",
+        "automation",
+        "SaaS"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "startuplist.africa"
+      ]
+    },
+    {
+      "slug": "modisar",
+      "name": "Modisar",
+      "category": "startup",
+      "sector": [
+        "agritech",
+        "livestock"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": "https://www.modisar.com",
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "vantage-pay",
+      "name": "VantagePay",
+      "category": "fintech",
+      "sector": [
+        "payments",
+        "fintech"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "ecocash-bw",
+      "name": "EcoCash Botswana / Eco Botswana",
+      "category": "fintech",
+      "sector": [
+        "mobile money"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "Econet",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "mybucks",
+      "name": "MyBucks Botswana",
+      "category": "fintech",
+      "sector": [
+        "mobile money"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "taslbom",
+      "name": "TaslBom",
+      "category": "fintech",
+      "sector": [
+        "payments"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "ledgeriq",
+      "name": "LedgerIQ",
+      "category": "fintech",
+      "sector": [
+        "fintech",
+        "SaaS",
+        "AI"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "startuplist.africa"
+      ]
+    },
+    {
+      "slug": "nako-pula",
+      "name": "Nako Pula",
+      "category": "fintech",
+      "sector": [
+        "fintech",
+        "SaaS"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "startuplist.africa"
+      ]
+    },
+    {
+      "slug": "paysense",
+      "name": "PaySense",
+      "category": "fintech",
+      "sector": [
+        "payments",
+        "SaaS"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "startuplist.africa"
+      ]
+    },
+    {
+      "slug": "zeroentry",
+      "name": "zeroEntry",
+      "category": "fintech",
+      "sector": [
+        "payments",
+        "SaaS",
+        "AI"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "startuplist.africa"
+      ]
+    },
+    {
+      "slug": "slash",
+      "name": "Slash",
+      "category": "fintech",
+      "sector": [
+        "payments",
+        "SaaS"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Botswana Tech Fund portfolio.",
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "botswanatech.com"
+      ]
+    },
+    {
+      "slug": "moovha",
+      "name": "Moovha",
+      "category": "fintech",
+      "sector": [
+        "WhatsApp wallet",
+        "mobile money"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Botswana Tech Fund portfolio.",
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "botswanatech.com"
+      ]
+    },
+    {
+      "slug": "ipachi-capital",
+      "name": "Ipachi Capital",
+      "category": "fintech",
+      "sector": [
+        "investment",
+        "fintech"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Botswana Tech Fund portfolio.",
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "botswanatech.com"
+      ]
+    },
+    {
+      "slug": "areye",
+      "name": "Areye Technologies",
+      "category": "fintech",
+      "sector": [
+        "fintech",
+        "tech"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Botswana Tech Fund portfolio.",
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "botswanatech.com"
+      ]
+    },
+    {
+      "slug": "koloso",
+      "name": "Koloso",
+      "category": "fintech",
+      "sector": [
+        "tech"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Botswana Tech Fund portfolio.",
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "botswanatech.com"
+      ]
+    },
+    {
+      "slug": "letshego",
+      "name": "Letshego",
+      "category": "fintech",
+      "sector": [
+        "financial services",
+        "tech platforms"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "discovery-gate",
+      "name": "Discovery-Gate",
+      "category": "startup",
+      "sector": [
+        "tech"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "botsogo-jwame",
+      "name": "Botsogo Jwame",
+      "category": "startup",
+      "sector": [
+        "connected health records",
+        "healthtech"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Botswana Tech Fund portfolio.",
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "botswanatech.com"
+      ]
+    },
+    {
+      "slug": "plexilife",
+      "name": "Plexilife Health",
+      "category": "startup",
+      "sector": [
+        "healthtech"
+      ],
+      "location": [
+        "Selebi-Phikwe"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "yapili",
+      "name": "Yapili",
+      "category": "startup",
+      "sector": [
+        "telemedicine",
+        "healthtech"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "deaftronics",
+      "name": "Deaftronics",
+      "category": "startup",
+      "sector": [
+        "solar hearing aids",
+        "assistive tech"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "BOTEC spinout.",
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": []
+    },
+    {
+      "slug": "patientcare",
+      "name": "PatientCare",
+      "category": "startup",
+      "sector": [
+        "healthtech"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Botswana Tech Fund portfolio.",
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "botswanatech.com"
+      ]
+    },
+    {
+      "slug": "mobi-soft",
+      "name": "MOBI-SOFT",
+      "category": "bd ih-member",
+      "sector": [
+        "mobile",
+        "web"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "BW Company Finder.",
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "bih.co.bw"
+      ]
+    },
+    {
+      "slug": "share-me-studio",
+      "name": "Share Me Studio",
+      "category": "bd ih-member",
+      "sector": [
+        "2D/3D animation",
+        "games"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "bih.co.bw"
+      ]
+    },
+    {
+      "slug": "mobile-datalabs",
+      "name": "Mobile Datalabs",
+      "category": "bd ih-member",
+      "sector": [
+        "custom mobile",
+        "UAV",
+        "logistics",
+        "warehouse"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": "https://www.datalabs.mobi",
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "bih.co.bw"
+      ]
+    },
+    {
+      "slug": "spectrum-analytics",
+      "name": "Spectrum Analytics",
+      "category": "bd ih-member",
+      "sector": [
+        "data science",
+        "analytics"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": "info@spctrumcs.co.bw",
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "bih.co.bw"
+      ]
+    },
+    {
+      "slug": "leintel-code-masters",
+      "name": "Leintel Code Masters",
+      "category": "bd ih-member",
+      "sector": [
+        "iBranch jobs platform",
+        "software"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "bih.co.bw"
+      ]
+    },
+    {
+      "slug": "digital-natives",
+      "name": "Digital Natives",
+      "category": "bd ih-member",
+      "sector": [
+        "digital solutions"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "BDIH-resident; +267 76474888.",
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "bih.co.bw"
+      ]
+    },
+    {
+      "slug": "leverage-point",
+      "name": "Leverage Point",
+      "category": "bd ih-member",
+      "sector": [
+        "software"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": "kmsetimela@leveragepoint.co.bw",
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "BDIH-resident.",
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "bih.co.bw"
+      ]
+    },
+    {
+      "slug": "six-dots-studios",
+      "name": "Six Dots Studios",
+      "category": "bd ih-member",
+      "sector": [
+        "3D interactive"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "bih.co.bw"
+      ]
+    },
+    {
+      "slug": "hubcore",
+      "name": "HubCore Botswana",
+      "category": "bd ih-member",
+      "sector": [
+        "tech"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "private",
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": null,
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "bih.co.bw"
+      ]
+    },
+    {
+      "slug": "bokgoni-ai-labs",
+      "name": "Bokgoni AI Labs (Pty) Ltd",
+      "category": "startup",
+      "sector": [
+        "AI",
+        "automation",
+        "IoT",
+        "smart systems"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "100% Botswana-built & locally owned",
+      "website": "https://www.bokgoni.io",
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Botswana-built and locally owned AI lab making artificial intelligence, automation and smart systems practical; AI readiness, corporate training, customer-experience AI, contact-centre knowledge assistants, WhatsApp support, automation, IoT. 2-10 employees.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.bokgoni.io",
+        "https://linkedin.com/company/bokgoni-ai-labs"
+      ]
+    },
+    {
+      "slug": "aigentiq",
+      "name": "AIgentIQ",
+      "category": "startup",
+      "sector": [
+        "responsible applied AI",
+        "livestock",
+        "climate",
+        "health"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": "https://aigentiq.online",
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Responsible applied AI from Botswana; operates under Lubel Group Proprietary Limited. Builds decision-support prototypes for livestock (FMD/LSD screening, veterinary escalation), climate-aware health, agriculture; ledger-first/explainable AI architectures.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://aigentiq.online"
+      ]
+    },
+    {
+      "slug": "mopane-technologies",
+      "name": "Mopane Technologies (Pty) Ltd",
+      "category": "startup",
+      "sector": [
+        "AI",
+        "data",
+        "engineering",
+        "robotics",
+        "embedded",
+        "IoT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": "https://mopane.ai",
+      "careersUrl": null,
+      "applyEmail": "hello@mopane.ai",
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Botswana-based technology company building public-good products and commercial AI/data/engineering solutions. Flagship Bopa programming platform for learners (bopa.dev); project-based applied AI, data engineering, robotics, embedded/IoT.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://mopane.ai",
+        "https://bopa.dev"
+      ]
+    },
+    {
+      "slug": "asante-tech-group",
+      "name": "Asante Tech Group",
+      "category": "startup",
+      "sector": [
+        "AI",
+        "enterprise software",
+        "blockchain",
+        "IoT",
+        "data",
+        "cybersecurity"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": "100% Botswana citizen-owned",
+      "website": "https://asantetech.com",
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "100% citizen-owned; AI-driven solutions (ML, NLP, automation), mobile/web apps, blockchain, IoT/prototyping, enterprise software, data analytics/cloud, cybersecurity. Product BAITS AI Agent (WhatsApp livestock assistant). Clients include Government of Botswana, BTC, Ministry of Agriculture.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://asantetech.com"
+      ]
+    },
+    {
+      "slug": "sageworks-ai",
+      "name": "SAGEWORKS AI",
+      "category": "startup",
+      "sector": [
+        "deep-tech AI research",
+        "ledger-first temporal AI"
+      ],
+      "location": [
+        "Maun"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Deep-tech research and engineering lab building foundational AI systems; ledger-first and temporal AI architectures for transparent, explainable, scalable decision-making. Listed on F6S.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.f6s.com/companies/botswana/lo"
+      ]
+    },
+    {
+      "slug": "physiomx",
+      "name": "Physiomx",
+      "category": "startup",
+      "sector": [
+        "animal intelligence",
+        "connected devices",
+        "AI",
+        "data analytics"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Building an animal intelligence platform: connected livestock devices + AI + data analytics to monitor health, security and productivity. Founded 2026. Listed on F6S.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.f6s.com/companies/botswana/lo"
+      ]
+    },
+    {
+      "slug": "milpha-eco-forge",
+      "name": "Milpha Eco Forge",
+      "category": "startup",
+      "sector": [
+        "AI precision agriculture",
+        "agritech"
+      ],
+      "location": [
+        "Palapye"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "AI-powered precision agriculture platform for crop/livestock management, climate-risk monitoring, irrigation, pest/disease prediction, market access; local language, future drones/satellite/sensors. Founded 2025. Listed on F6S.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.f6s.com/companies/botswana/lo"
+      ]
+    },
+    {
+      "slug": "aero-bw",
+      "name": "AERO.BW",
+      "category": "startup",
+      "sector": [
+        "AI",
+        "aviation",
+        "art",
+        "advocacy"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Botswana's first youth-led AI venture; aviation, AI, art and advocacy. Listed on F6S.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.f6s.com/companies/botswana/lo"
+      ]
+    },
+    {
+      "slug": "consultfluent",
+      "name": "ConsultFluent",
+      "category": "startup",
+      "sector": [
+        "AI consulting"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Bespoke AI consulting / solutions. Listed on F6S 'Top AI in Gaborone'.",
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.f6s.com/companies/botswana/lo"
+      ]
+    },
+    {
+      "slug": "iqube-botswana",
+      "name": "IQube Botswana",
+      "category": "it-services",
+      "sector": [
+        "IT services",
+        "support"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": true,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "IT services/support. Former student attachments converted to full-time staff; named on SignalHire and LinkedIn.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services",
+        "https://www.linkedin.com/posts/georgy-moni-a6976a264_industrialattachment-ict-networking-activity-7361787414064812032-zoqp"
+      ]
+    },
+    {
+      "slug": "rosedale-technologies",
+      "name": "Rosedale Technologies",
+      "category": "it-services",
+      "sector": [
+        "IT services",
+        "consulting"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "IT services and consulting company.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.arounddeal.com/company-industry/it-services-and-it-consulting/bw",
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "acctech-botswana",
+      "name": "AccTech Botswana",
+      "category": "it-services",
+      "sector": [
+        "IT services",
+        "accounting tech"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "IT services and consulting.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.arounddeal.com/company-industry/it-services-and-it-consulting/bw",
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "votex-systems",
+      "name": "VOTEX SYSTEMS",
+      "category": "it-services",
+      "sector": [
+        "IT services"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "IT services company.",
+      "verified": false,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.arounddeal.com/company-industry/it-services-and-it-consulting/bw"
+      ]
+    },
+    {
+      "slug": "compucare-botswana",
+      "name": "CompuCare Botswana",
+      "category": "it-services",
+      "sector": [
+        "IT support",
+        "services"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "IT services/support.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "abaricom",
+      "name": "AbariCom",
+      "category": "it-services",
+      "sector": [
+        "IT services"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "IT services company.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "digitalgae-technologies",
+      "name": "DigitalGae Technologies",
+      "category": "it-services",
+      "sector": [
+        "digital solutions"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Digital/IT solutions.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "brightlabs",
+      "name": "BrightLabs",
+      "category": "it-services",
+      "sector": [
+        "software",
+        "IT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Technology company.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "empire-synergy",
+      "name": "Empire Synergy (Pty) Ltd",
+      "category": "it-services",
+      "sector": [
+        "IT services"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "IT services company.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "theneohub",
+      "name": "TheNeoHub Innovation Lab",
+      "category": "it-services",
+      "sector": [
+        "innovation lab",
+        "software"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Innovation lab.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "the-business-joint",
+      "name": "The Business Joint",
+      "category": "it-services",
+      "sector": [
+        "IT services"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "IT/technology services.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "cyberhub-africa",
+      "name": "CyberHub Africa",
+      "category": "it-services",
+      "sector": [
+        "cybersecurity",
+        "IT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Cybersecurity/IT.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "yamee-africa",
+      "name": "Yamee Africa",
+      "category": "it-services",
+      "sector": [
+        "IT services"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "IT services.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "africancyber-security",
+      "name": "AfricanCyber Security",
+      "category": "it-services",
+      "sector": [
+        "cybersecurity"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Cybersecurity services.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "electronic-consultants",
+      "name": "Electronic Consultants (Pty) Ltd",
+      "category": "it-services",
+      "sector": [
+        "IT",
+        "electronics"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "IT/electronics consultancy.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "mgt-solutions",
+      "name": "Mgt Solutions",
+      "category": "it-services",
+      "sector": [
+        "IT services"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "IT services.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "mobisoft-infortech",
+      "name": "Mobisoft Infortech",
+      "category": "it-services",
+      "sector": [
+        "mobile",
+        "software"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Mobile/software solutions.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "shadow-tech",
+      "name": "Shadow Tech",
+      "category": "it-services",
+      "sector": [
+        "IT services"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "IT services.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "4teck-it",
+      "name": "4Teck IT",
+      "category": "it-services",
+      "sector": [
+        "IT services"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "IT services.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "gcsat-botswana",
+      "name": "GCSat Botswana",
+      "category": "it-services",
+      "sector": [
+        "satellite",
+        "networking",
+        "ICT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Satellite/ICT services.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "penthaus",
+      "name": "PENTHAUS",
+      "category": "it-services",
+      "sector": [
+        "IT services"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "IT services.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "i-centric",
+      "name": "i-Centric",
+      "category": "it-services",
+      "sector": [
+        "IT services"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "IT services.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "senka-group",
+      "name": "Senka Group",
+      "category": "it-services",
+      "sector": [
+        "IT services"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "IT services group.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "webmart-botswana",
+      "name": "Webmart Botswana",
+      "category": "it-services",
+      "sector": [
+        "web",
+        "IT"
+      ],
+      "location": [
+        "Tlokweng"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Web/IT services.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "inq-botswana",
+      "name": "inq. Botswana",
+      "category": "it-services",
+      "sector": [
+        "IT services"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "IT services.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "nsmc",
+      "name": "NSMC",
+      "category": "it-services",
+      "sector": [
+        "IT services"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "IT services.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "sit-africa",
+      "name": "SIT Africa",
+      "category": "it-services",
+      "sector": [
+        "IT services"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "IT services; distinct from SIT (Systems & Information Technology).",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "south-consult",
+      "name": "South Consult",
+      "category": "it-services",
+      "sector": [
+        "IT consulting"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "IT consulting.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "intech-power",
+      "name": "Intech Power",
+      "category": "it-services",
+      "sector": [
+        "energy",
+        "ICT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Energy/ICT.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "sido-energy",
+      "name": "SIDO Energy",
+      "category": "it-services",
+      "sector": [
+        "energy",
+        "ICT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Energy solutions.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "apjakal-it-solutions",
+      "name": "Apjakal IT Solutions",
+      "category": "it-services",
+      "sector": [
+        "IT services"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "IT services.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "diamond-unearthed",
+      "name": "Diamond Unearthed",
+      "category": "it-services",
+      "sector": [
+        "data",
+        "mining tech"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Technology company.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "accfinex-consultancy",
+      "name": "Accfinex Consultancy",
+      "category": "it-services",
+      "sector": [
+        "accounting",
+        "IT consulting"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Consultancy.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "royal-engineering",
+      "name": "Royal Engineering Pty Ltd",
+      "category": "it-services",
+      "sector": [
+        "engineering",
+        "IT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Engineering.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "pc-net",
+      "name": "PC Net (Pty) Ltd",
+      "category": "it-services",
+      "sector": [
+        "IT services"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "IT services.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "julzon",
+      "name": "Julzon",
+      "category": "it-services",
+      "sector": [
+        "IT services"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "IT services.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "focus-surveys",
+      "name": "Focus Surveys",
+      "category": "it-services",
+      "sector": [
+        "data collection",
+        "mobile apps"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Data collection.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "pcg-software",
+      "name": "PCG Software",
+      "category": "it-services",
+      "sector": [
+        "software"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Software.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "replic8-cloud-services",
+      "name": "Replic8 Cloud Services",
+      "category": "it-services",
+      "sector": [
+        "cloud"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Cloud services.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "asc-services-botswana",
+      "name": "ASC Services Botswana",
+      "category": "it-services",
+      "sector": [
+        "IT sales",
+        "support"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "IT sales & support.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services",
+        "https://www.arounddeal.com/company-industry/it-services-and-it-consulting/bw"
+      ]
+    },
+    {
+      "slug": "blackoak-consulting",
+      "name": "BlackOak Consulting",
+      "category": "it-services",
+      "sector": [
+        "IT consulting"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "IT consulting.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "vulnar-systems",
+      "name": "Vulnar Systems",
+      "category": "it-services",
+      "sector": [
+        "cybersecurity",
+        "IT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Cybersecurity/IT.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "feers",
+      "name": "FEERS",
+      "category": "it-services",
+      "sector": [
+        "IT services"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "IT services.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "mechano-technix",
+      "name": "Mechano Technix Pty Ltd",
+      "category": "it-services",
+      "sector": [
+        "engineering",
+        "IT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Engineering/IT.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "earthridge-engineering",
+      "name": "Earthridge Engineering Solutions",
+      "category": "it-services",
+      "sector": [
+        "engineering",
+        "geospatial",
+        "IT"
+      ],
+      "location": [
+        "Jwaneng"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Engineering; geospatial.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "eia-projects",
+      "name": "E.I.A PROJECTS PTY LTD",
+      "category": "it-services",
+      "sector": [
+        "engineering",
+        "IT"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "Engineering/IT projects.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "nextel-enterprises",
+      "name": "Nextel Enterprises (Pty) Ltd",
+      "category": "it-services",
+      "sector": [
+        "IT services"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "IT services.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.arounddeal.com/company-industry/it-services-and-it-consulting/bw"
+      ]
+    },
+    {
+      "slug": "csns",
+      "name": "CSNS",
+      "category": "it-services",
+      "sector": [
+        "IT services"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "IT services.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.arounddeal.com/company-industry/it-services-and-it-consulting/bw"
+      ]
+    },
+    {
+      "slug": "corteq",
+      "name": "CORTEQ",
+      "category": "it-services",
+      "sector": [
+        "IT services"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "IT services.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.arounddeal.com/company-industry/it-services-and-it-consulting/bw"
+      ]
+    },
+    {
+      "slug": "infraspec",
+      "name": "Infraspec",
+      "category": "it-services",
+      "sector": [
+        "IT infrastructure"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "IT infrastructure.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.arounddeal.com/company-industry/it-services-and-it-consulting/bw"
+      ]
+    },
+    {
+      "slug": "modi-investments",
+      "name": "Modi Investments (Pty) Ltd",
+      "category": "it-services",
+      "sector": [
+        "IT services",
+        "investment"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "IT services.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    },
+    {
+      "slug": "oem-applications",
+      "name": "OEM Applications (Pty) Ltd",
+      "category": "it-services",
+      "sector": [
+        "IT services"
+      ],
+      "location": [
+        "Gaborone"
+      ],
+      "ownership": null,
+      "website": null,
+      "careersUrl": null,
+      "applyEmail": null,
+      "offersAttachment": null,
+      "offersInternship": null,
+      "attachmentNotes": null,
+      "citizensOnly": null,
+      "docsRequired": null,
+      "notes": "IT services.",
+      "verified": true,
+      "lastVerified": "2026-11-26",
+      "sources": [
+        "https://www.signalhire.com/companies/bw/by-industry/it-services"
+      ]
+    }
+  ],
+  "unverifiedNames": [
+    "Bismarck",
+    "Data Cloud Botswana",
+    "TechBulls Botswana",
+    "Afrovenus Technologies",
+    "MicroTeck Enterprises",
+    "BIT Management Services",
+    "Businesoft Systems",
+    "BNovate",
+    "Zeeck Digital Concept",
+    "Modest Projects",
+    "MOONSTONE-MORO GROUP",
+    "3i Group",
+    "RA Consulting Services (RACS)",
+    "Rosedale Technologies",
+    "AccTech Botswana",
+    "Broadband Botswana Internet",
+    "GCSat Botswana",
+    "HardPro",
+    "CBI-Solutions",
+    "Transform IT",
+    "NovaSoft Technologies",
+    "Hexaract Network Experts",
+    "Cloudsparq",
+    "Replic8 Cloud Services",
+    "Corporate Cloud Solutions",
+    "Augmenta Cyber Security",
+    "Secureit",
+    "Dreamteam Data",
+    "eMage Computing",
+    "Cyber Logistics/ZebraNet",
+    "Alternative Technologies",
+    "Keiko Tech",
+    "Triton Network Technologies",
+    "Claywood",
+    "Subnet",
+    "Cloud Consulting Botswana",
+    "Apex Holdings",
+    "Sepapane Group",
+    "Mofiati Solutions",
+    "Eoh Consulting",
+    "ZebraNet",
+    "Smart Draw (Palapye)",
+    "Sesigo Cloud",
+    "Mivani",
+    "Outbox Innovation",
+    "MOPISTA",
+    "Tempest Gold",
+    "Ziigie",
+    "Pricemate",
+    "Angular Creative Labs",
+    "Keakopa / Explore Botswana",
+    "Vantage Properties",
+    "Zeal and Zest",
+    "Skymart",
+    "App Digital Hub / Marskay.com",
+    "Nimbus Engineering",
+    "Cyber Kajum Rigs",
+    "Classmate Online",
+    "Digital Treasure International",
+    "Skymouse IT-Consult",
+    "Skymouse",
+    "Brands Intelligence Marketing",
+    "App Space Group",
+    "4TeckIT / 4Teck IT",
+    "African Business Solutions Provider",
+    "Dottess",
+    "10x Technologies",
+    "Optimum Quality",
+    "SECSOFT",
+    "Logic Gate Capital",
+    "GRP Spallenta",
+    "Noble Media Outreach",
+    "Intellisoft",
+    "Bansoft",
+    "The Wire Media Agency",
+    "BlackOak Consulting",
+    "Cougar",
+    "UX LOGIC",
+    "OmniMedia",
+    "PCG Software",
+    "Cad-World Solutions",
+    "Asset Track Africa",
+    "Waphil Tech Solutions",
+    "AppleBox",
+    "Nova Leap Botswana",
+    "Pula Link Technologies",
+    "Groove Tek",
+    "Kuno Compu-Tech",
+    "Tech-Sec LABS",
+    "Code Wave Innovations Botswana",
+    "ByteBridge Technologies",
+    "Website UI/UX Design Solutions",
+    "QuantumMind Consulting",
+    "Axlor Botswana",
+    "VeroNext",
+    "Serialhq",
+    "Assertive Solution",
+    "Bluescript (South Africa + BW office)",
+    "Softdigits Enterprises",
+    "Nugoe",
+    "Lion Motors (IT)",
+    "RenderHeads",
+    "Tirisano Consulting",
+    "Southern Mapping",
+    "National Food Technology Research Centre",
+    "Bauer-Dewet Equipment",
+    "AoB Academe",
+    "CORTEQ",
+    "VOTEX SYSTEMS",
+    "ASC Services Botswana",
+    "Infraspec",
+    "Nextel Enterprises",
+    "CSNS",
+    "DigitalGae Technologies",
+    "AbariCom",
+    "Empire Synergy",
+    "BrightLabs",
+    "CyberHub Africa",
+    "Yamee Africa",
+    "AfricanCyber Security",
+    "PENTHAUS",
+    "i-Centric",
+    "Senka Group",
+    "Modi Investments",
+    "Electronic Consultants",
+    "South Consult",
+    "NSMC",
+    "inq. Botswana",
+    "Apjakal IT Solutions",
+    "Royal Engineering",
+    "Earthridge Engineering Solutions",
+    "Integrated Research Hub",
+    "Accfinex Consultancy",
+    "FEERS",
+    "Mechano Technix Pty Ltd",
+    "E.I.A PROJECTS PTY LTD",
+    "Shadow Tech",
+    "Julzon",
+    "IQubeBotswana",
+    "OEM Applications",
+    "Intech Power",
+    "LeveragePointBW",
+    "SIDO Energy",
+    "Tracker Botswana",
+    "Ctrack Botswana"
+  ],
+  "portals": [
+    {
+      "name": "JobsBotswana",
+      "url": "https://www.jobsbotswana.info"
+    },
+    {
+      "name": "Jobs4BW",
+      "url": "https://www.jobs4bw.com"
+    },
+    {
+      "name": "Sky Jobs Botswana",
+      "url": "https://www.skyjobs.co.bw"
+    },
+    {
+      "name": "Botswana Gazette",
+      "url": "https://www.thegazette.news"
+    },
+    {
+      "name": "Mmegi",
+      "url": "https://www.mmegi.bw"
+    },
+    {
+      "name": "Government of Botswana vacancies",
+      "url": "https://www.gov.bw"
+    },
+    {
+      "name": "Freedom 77 Recruitment",
+      "url": "https://jobs.freedom77.org",
+      "email": "info@freedom77.org"
+    },
+    {
+      "name": "iBranch Recruiters",
+      "url": "https://www.ibranchrecruiters.com",
+      "email": "info@ibranchrecruiters.com"
+    },
+    {
+      "name": "YouthLinkBotswana",
+      "url": "https://www.youthlinkbotswana.org"
+    },
+    {
+      "name": "DNSI / MYSC National Internship Programme",
+      "url": "https://www.gov.bw/employment-apprentice",
+      "email": "bgcis@gov.bw"
+    },
+    {
+      "name": "Request for Interns by Organisations (DNSI)",
+      "url": "https://www.gov.bw/employment-apprentice/request-interns-organisations",
+      "email": "bgcis@gov.bw"
+    },
+    {
+      "name": "jobs.accaglobal.com (EY etc.)",
+      "url": "https://jobs.accaglobal.com"
+    },
+    {
+      "name": "FirstRand workday",
+      "url": "https://firstrand.wd3.myworkdayjobs.com"
+    },
+    {
+      "name": "Botswana Information Technology Society (BITS)",
+      "url": "https://bits.org.bw"
+    },
+    {
+      "name": "Computer Society of Botswana (CSB)",
+      "url": null
+    }
+  ],
+  "governmentPrograms": [
+    {
+      "name": "National Internship Programme (NIP)",
+      "operator": "Department of National Service and Internship (DNSI), Ministry of Youth, Sport and Culture (MYSC)",
+      "eligible": "unemployed Botswana citizen graduates under 35",
+      "duration": "up to 2 years",
+      "allowanceBWP": 1420,
+      "docsRequired": [
+        "certified Omang",
+        "certified qualifications",
+        "CV",
+        "references"
+      ],
+      "apply": "MYSC headquarters and district offices",
+      "notes": "Placement in govt, SOEs, NGOs, CBOs, private training-levy payers incl international."
+    },
+    {
+      "name": "Graduate Volunteer Scheme (GVS)",
+      "operator": "DNSI / MYSC",
+      "eligible": "citizen graduates",
+      "duration": "12 months",
+      "allowanceBWP": 600,
+      "docsRequired": null,
+      "apply": "MYSC",
+      "notes": null
+    },
+    {
+      "name": "Tirelo Sechaba",
+      "operator": "DNSI / MYSC",
+      "eligible": "citizens",
+      "duration": "up to 10 years",
+      "allowanceBWP": 700,
+      "docsRequired": null,
+      "apply": "MYSC",
+      "notes": "National volunteer service."
+    },
+    {
+      "name": "Request for Interns by Organisations",
+      "operator": "Ministry of Labour & Home Affairs, Department of Employment Services",
+      "eligible": "employers (govt, SOEs, NGOs, CBOs, private training-levy payers, international placement)",
+      "duration": null,
+      "allowanceBWP": null,
+      "docsRequired": [
+        "Intern Request Form"
+      ],
+      "apply": "Department of Employment Services, Gaborone; email bgcis@gov.bw",
+      "notes": "Private sector receives shortlist; employer + intern complete Return Slip + Performance Contract + monthly Confirmation + Exit forms."
+    },
+    {
+      "name": "ICTAssociate@BITRI Youth Associate ICT Programme",
+      "operator": "BITRI",
+      "eligible": "youth",
+      "duration": "2 years",
+      "allowanceBWP": null,
+      "docsRequired": null,
+      "apply": "bitri.co.bw / Signcoach",
+      "notes": "Hands-on research internships; Kanye/Palapye; verify current."
+    },
+    {
+      "name": "University attachment offices",
+      "operator": "UB, BAC, BIUST, BUAN, Botho, FCTVE",
+      "eligible": "students",
+      "duration": null,
+      "allowanceBWP": null,
+      "docsRequired": null,
+      "apply": "School career portal",
+      "notes": "Universities maintain attachment lists and pipelines (e.g. UB-Choppies, Debswana, FCTVE-IT-IQ)."
+    }
+  ],
+  "applying": {
+    "summary": "Most listings use 'attachment'/'industrial attachment' for short student placements (typically 6 months, or university-set durations) and 'internship' for set programmes. Only verified entries have sourced evidence; offersAttachment/offersInternship=null means unknown, not 'no'. Always confirm current openings on the employer's official site — closing dates in this dataset are illustrative.",
+    "attachmentTerms": [
+      "attachment",
+      "industrial attachment",
+      "student attachment",
+      "attaché",
+      "internship",
+      "student intern",
+      "work-integrated learning",
+      "WIL",
+      "placement",
+      "practical training",
+      "experiential learning"
+    ],
+    "documents": [
+      "CV (recent, 1–2 pages)",
+      "cover letter / motivation letter",
+      "placement letter from your institution (often required)",
+      "certified transcripts",
+      "certified copy of Omang (national ID)",
+      "certified copies of qualifications/certificates",
+      "2–3 academic/professional references",
+      "proof of enrolment / results in progress (some employers)"
+    ],
+    "tips": [
+      "Subject line = exact job title.",
+      "Most listings say only shortlisted candidates will be contacted.",
+      "No hand delivery at many; check instructions.",
+      "Citizens-only is common for government, parastatals and the National Internship Programme.",
+      "Don't apply through agents asking for fees; verify contacts on official sites.",
+      "Check university/college attachment offices and Botswana Qualifications Authority (BQA) lists for recognised attachment placement rules.",
+      "Typical attachment duration: 6 months; university-set periods vary.",
+      "Never pay to apply."
+    ],
+    "portalsNote": "See `bw-tech portals` for job boards, recruiters, and university pipelines.",
+    "programsNote": "See `bw-tech programs` for government internship/attachment programmes (DNSI NIP/GVS/Tirelo Sechaba, Request for Interns, BITRI ICTAssociate, university attachment offices)."
+  }
+}

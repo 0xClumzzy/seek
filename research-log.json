@@ -1,0 +1,521 @@
+{
+  "checked_at": "2026-11-26T06:11:03Z",
+  "total": 73,
+  "ok": 54,
+  "blocked": 5,
+  "unreachable": 12,
+  "error": 2,
+  "results": [
+    {
+      "name": "Access Bank Botswana",
+      "url": "https://www.accessbankplc.com",
+      "kind": "site",
+      "status": "blocked",
+      "code": "403"
+    },
+    {
+      "name": "BCX / BCX Ultimate Software (Business Connexion group)",
+      "url": "https://www.bcx.co.za",
+      "kind": "site",
+      "status": "blocked",
+      "code": "403"
+    },
+    {
+      "name": "EY Botswana",
+      "url": "https://jobs.accaglobal.com",
+      "kind": "careers",
+      "status": "blocked",
+      "code": "403"
+    },
+    {
+      "name": "Exploration Investment Company Botswana (EICB)",
+      "url": "https://www.eicb.co.bw",
+      "kind": "site",
+      "status": "blocked",
+      "code": "403"
+    },
+    {
+      "name": "PwC Botswana",
+      "url": "https://www.pwc.com/bw",
+      "kind": "site",
+      "status": "blocked",
+      "code": "403"
+    },
+    {
+      "name": "Corporate Business Solutions (CBS) Botswana",
+      "url": "https://www.cbs-botswana.com",
+      "kind": "site",
+      "status": "error",
+      "code": "404"
+    },
+    {
+      "name": "FirstRand workday",
+      "url": "https://firstrand.wd3.myworkdayjobs.com",
+      "kind": "portal",
+      "status": "error",
+      "code": "406"
+    },
+    {
+      "name": "AIgentIQ",
+      "url": "https://aigentiq.online",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Absa Botswana",
+      "url": "https://www.absa.co.bw",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Alpha Direct",
+      "url": "https://www.alphadirect.co.bw",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Alpha Direct",
+      "url": "https://odoo.alphadirect.co.bw/jobs",
+      "kind": "careers",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Anton Tech (Project Anton)",
+      "url": "https://www.anton.co.bw",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Asante Tech Group",
+      "url": "https://asantetech.com",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Bank Gaborone",
+      "url": "https://www.bankgaborone.co.bw",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Bank of Botswana",
+      "url": "https://www.bb.org.bw",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Bokgoni AI Labs (Pty) Ltd",
+      "url": "https://www.bokgoni.io",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Botswana Communications Regulatory Authority (BOCRA)",
+      "url": "https://www.bocra.org.bw",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Botswana Digital & Innovation Hub (BDIH; formerly Botswana Innovation Hub)",
+      "url": "https://www.bih.co.bw",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Botswana Digital & Innovation Hub (BDIH; formerly Botswana Innovation Hub)",
+      "url": "https://www.bih.co.bw/our-members",
+      "kind": "careers",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Botswana Fibre Networks (BOFINET)",
+      "url": "https://www.bofinet.co.bw",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Botswana Gazette",
+      "url": "https://www.thegazette.news",
+      "kind": "portal",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Botswana Information Technology Society (BITS)",
+      "url": "https://bits.org.bw",
+      "kind": "portal",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Botswana Institute of Technology Research and Innovation (BITRI)",
+      "url": "https://bitri.co.bw",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Botswana Meat Commission",
+      "url": "https://www.bmc.bw",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Botswana Post",
+      "url": "https://www.botswanapost.co.bw",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Botswana Post Office Savings & Credit Cooperative (BPOSACCOS)",
+      "url": "https://www.bposaccos.co.bw",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Botswana Stock Exchange (BSE)",
+      "url": "https://www.bse.co.bw",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Botswana Tech Fund",
+      "url": "https://www.botswanatech.com",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Botswana Telecommunications Corporation (BTC)",
+      "url": "https://www.btc.bw",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Brastorne",
+      "url": "https://www.brastorne.com",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Cloud Point BW",
+      "url": "https://www.cloudpoint.co.bw",
+      "kind": "site",
+      "status": "ok",
+      "code": "301"
+    },
+    {
+      "name": "Cloud Point BW",
+      "url": "https://www.cloudpoint.co.bw/careers",
+      "kind": "careers",
+      "status": "ok",
+      "code": "301"
+    },
+    {
+      "name": "Consult IT (CIT)",
+      "url": "https://www.cit.co.bw",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Core Technology (Pty) Ltd (CoreTechBW)",
+      "url": "https://www.coretechbw.com",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Debswana Diamond Company",
+      "url": "https://www.debswana.com",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Deloitte Botswana",
+      "url": "https://www.deloitte.com/bw",
+      "kind": "site",
+      "status": "ok",
+      "code": "302"
+    },
+    {
+      "name": "EY Botswana",
+      "url": "https://www.ey.com",
+      "kind": "site",
+      "status": "ok",
+      "code": "302"
+    },
+    {
+      "name": "FNB Botswana (FirstRand)",
+      "url": "https://www.fnbbotswana.co.bw",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "FNB Botswana (FirstRand)",
+      "url": "https://www.fnbbotswana.co.bw/careers",
+      "kind": "careers",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "FinDev Services (Pty) Ltd",
+      "url": "https://www.findevsoft.com",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Freedom 77 Recruitment",
+      "url": "https://jobs.freedom77.org",
+      "kind": "portal",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "ICL Botswana (International Computers Ltd)",
+      "url": "https://www.icl.bw",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "IT Integrators (ITi) Botswana",
+      "url": "https://www.itibots.com",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "IT-IQ Botswana (ITIQ)",
+      "url": "https://www.itiq.co.bw",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Jobs4BW",
+      "url": "https://www.jobs4bw.com",
+      "kind": "portal",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "JobsBotswana",
+      "url": "https://www.jobsbotswana.info",
+      "kind": "portal",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "KPMG Botswana",
+      "url": "https://home.kpmg/bw",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Mascom Wireless Botswana",
+      "url": "https://www.mascom.bw",
+      "kind": "site",
+      "status": "ok",
+      "code": "301"
+    },
+    {
+      "name": "Mascom Wireless Botswana",
+      "url": "https://www.mascom.bw/careers",
+      "kind": "careers",
+      "status": "ok",
+      "code": "301"
+    },
+    {
+      "name": "Mmegi",
+      "url": "https://www.mmegi.bw",
+      "kind": "portal",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Modisar",
+      "url": "https://www.modisar.com",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Mopane Technologies (Pty) Ltd",
+      "url": "https://mopane.ai",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Orange Botswana",
+      "url": "https://www.orange.co.bw",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Orange Botswana",
+      "url": "https://orange.jobs",
+      "kind": "careers",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Sky Jobs Botswana",
+      "url": "https://www.skyjobs.co.bw",
+      "kind": "portal",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Stanbic Bank Botswana",
+      "url": "https://www.stanbicbank.co.bw",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Standard Chartered Botswana",
+      "url": "https://www.sc.com/bw",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Syntax",
+      "url": "https://www.syntax.com",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Zimele Technologies Botswana",
+      "url": "https://zimele.co.bw",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "iBranch Recruiters",
+      "url": "https://www.ibranchrecruiters.com",
+      "kind": "portal",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "Übber Software (Pty) Ltd",
+      "url": "https://www.ubbersoftware.com",
+      "kind": "site",
+      "status": "ok",
+      "code": "200"
+    },
+    {
+      "name": "BancABC Botswana",
+      "url": "https://www.bancabc.bw",
+      "kind": "site",
+      "status": "unreachable",
+      "code": "000"
+    },
+    {
+      "name": "Botswana Power Corporation (BPC)",
+      "url": "https://www.bpc.bw",
+      "kind": "site",
+      "status": "unreachable",
+      "code": "000"
+    },
+    {
+      "name": "Botswana Railways",
+      "url": "https://www.br.bw",
+      "kind": "site",
+      "status": "unreachable",
+      "code": "000"
+    },
+    {
+      "name": "Botswana Technology Centre (BOTEC)",
+      "url": "https://www.botec.bw",
+      "kind": "site",
+      "status": "unreachable",
+      "code": "000"
+    },
+    {
+      "name": "DNSI / MYSC National Internship Programme",
+      "url": "https://www.gov.bw/employment-apprentice",
+      "kind": "portal",
+      "status": "unreachable",
+      "code": "000"
+    },
+    {
+      "name": "First Capital Bank Botswana (FMBcapital)",
+      "url": "https://www.fmbcapital.com",
+      "kind": "site",
+      "status": "unreachable",
+      "code": "000"
+    },
+    {
+      "name": "Ministry of Communications, Science and Technology / Ministry of ICT",
+      "url": "https://www.gov.bw",
+      "kind": "site",
+      "status": "unreachable",
+      "code": "000"
+    },
+    {
+      "name": "Mobile Datalabs",
+      "url": "https://www.datalabs.mobi",
+      "kind": "site",
+      "status": "unreachable",
+      "code": "000"
+    },
+    {
+      "name": "Nedbank Botswana",
+      "url": "https://www.nedbank.co.bw",
+      "kind": "site",
+      "status": "unreachable",
+      "code": "000"
+    },
+    {
+      "name": "RPC Data Limited",
+      "url": "https://www.rpcdata.co.bw",
+      "kind": "site",
+      "status": "unreachable",
+      "code": "000"
+    },
+    {
+      "name": "Request for Interns by Organisations (DNSI)",
+      "url": "https://www.gov.bw/employment-apprentice/request-interns-organisations",
+      "kind": "portal",
+      "status": "unreachable",
+      "code": "000"
+    },
+    {
+      "name": "YouthLinkBotswana",
+      "url": "https://www.youthlinkbotswana.org",
+      "kind": "portal",
+      "status": "unreachable",
+      "code": "000"
+    }
+  ]
+}
